@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.2",
-  "releaseNotes": "Initial public update channel.",
+  "versionCode": 6,
+  "versionName": "1.1.1",
+  "releaseNotes": "Word Connect 1.1.1 release.",
   "apkUrl": "https://github.com/DonatorHD/WordConnect-Releases/releases/latest/download/WordConnect.apk",
   "minimumSupportedVersionCode": 1
 }
