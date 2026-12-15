@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.1.8",
-  "releaseNotes": "Added a slide-right map reset after completing all destinations; reset clears map progress while preserving lifetime statistics; play time now displays total minutes and seconds; preserved sound settings and the in-app updater.",
+  "versionCode": 14,
+  "versionName": "1.1.9",
+  "releaseNotes": "Fixed the in-app updater APK filename mismatch so the downloaded file is correctly handed to Android's package installer; retained map replay and lifetime statistics.",
   "apkUrl": "https://github.com/DonatorHD/WordConnect-Releases/releases/latest/download/WordConnect.apk",
   "minimumSupportedVersionCode": 1
 }
