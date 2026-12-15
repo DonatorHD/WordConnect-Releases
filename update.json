@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.4",
-  "releaseNotes": "Moved Settings to the home header as an icon-only action; removed the Games available statistic; compacted the remaining homepage statistics; removed the four Map shortcut buttons while keeping the Map tab; removed the Continue your journey section.",
+  "versionCode": 10,
+  "versionName": "1.1.5",
+  "releaseNotes": "Hardened APK installation with archive validation and the Android package installer; moved Settings to an icon-only home-header action; removed Games available; compacted homepage statistics; removed redundant Map shortcuts and Continue your journey while retaining the Map tab.",
   "apkUrl": "https://github.com/DonatorHD/WordConnect-Releases/releases/latest/download/WordConnect.apk",
   "minimumSupportedVersionCode": 1
 }
