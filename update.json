@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.1.9",
-  "releaseNotes": "Fixed the in-app updater APK filename mismatch so the downloaded file is correctly handed to Android's package installer; retained map replay and lifetime statistics.",
+  "versionCode": 15,
+  "versionName": "1.1.10",
+  "releaseNotes": "Removed the settings subtitle and compacted settings layout; added a persistent vibration toggle that independently controls haptic feedback. Retained updater, map replay, and lifetime statistics.",
   "apkUrl": "https://github.com/DonatorHD/WordConnect-Releases/releases/latest/download/WordConnect.apk",
   "minimumSupportedVersionCode": 1
 }
