@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.10",
-  "releaseNotes": "Removed the settings subtitle and compacted settings layout; added a persistent vibration toggle that independently controls haptic feedback. Retained updater, map replay, and lifetime statistics.",
+  "versionCode": 17,
+  "versionName": "1.1.12",
+  "releaseNotes": "Restored native haptic feedback with a device-vibrator fallback; aligned About section content; removed the home-page READY FOR A PUZZLE label.",
   "apkUrl": "https://github.com/DonatorHD/WordConnect-Releases/releases/latest/download/WordConnect.apk",
   "minimumSupportedVersionCode": 1
 }
